@@ -1,4 +1,11 @@
+# Generated staging data
+data/*.csv
+
+# API cache
+.cache*
+*.sqlite
+
+# Python
 venv/
-cache/
 __pycache__/
 *.pyc
